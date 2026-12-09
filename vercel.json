@@ -1,5 +1,5 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "installCommand": "npx --yes pnpm@12.3.4 install --frozen-lockfile",
-  "buildCommand": "npm-run-all check:env build:db check:db build:tracker:script build:recorder build:geo build:openapi && npx --yes pnpm@12.3.4 --filter \"./packages/**\" -r build && ./node_modules/.bin/tsc -p tsconfig.tracker.types.json && ./node_modules/.bin/next build --turbo"
+  "buildCommand": "bash scripts/build-vercel.sh"
 }
